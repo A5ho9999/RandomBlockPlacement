@@ -14,6 +14,7 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
 import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
 
 import static com.mojang.brigadier.arguments.IntegerArgumentType.getInteger;
 import static com.mojang.brigadier.arguments.IntegerArgumentType.integer;
@@ -41,8 +42,7 @@ public class RandomBlockPlacement implements ClientModInitializer {
     }
 
     private void setKeyBindings() {
-        final String category = "key.categories.randomblockplacement";
-        KeyBindingHelper.registerKeyBinding(onOff = new KeyBinding("key.randomblockplacement.toggle", InputUtil.Type.KEYSYM, GLFW_KEY_R, category));
+        KeyBindingHelper.registerKeyBinding(onOff = new KeyBinding("key.randomblockplacement.toggle", InputUtil.Type.KEYSYM, GLFW_KEY_R, new KeyBinding.Category(Identifier.of(MODID, MODID))));
         ClientTickEvents.END_CLIENT_TICK.register(e -> processKeyBinds());
     }
 

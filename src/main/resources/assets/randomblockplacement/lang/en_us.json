@@ -1,5 +1,5 @@
 {
-    "key.categories.randomblockplacement": "RandomBlockPlacement",
+    "key.category.randomblockplacement.randomblockplacement": "RandomBlockPlacement",
     "key.randomblockplacement.toggle": "Randomizer on/off",
     
     "msg.active": "Randomly switching between inventory positions %d and %d",
